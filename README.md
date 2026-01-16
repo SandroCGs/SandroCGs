@@ -21,7 +21,7 @@ Busco oportunidade de **estágio ou vaga júnior**.
 
 ## Design e prototipação
 Também desenvolvo **layouts e protótipos no Figma** para projetos próprios, com foco em fluxo e usabilidade (mobile e desktop).
-- Exemplo de projeto: https://www.figma.com/design/WskzpAVSMkEPP0RgdOOdNu/Ta-Safe-desktop
+- Exemplo de projeto: https://www.figma.com/design/UjemzhsKM3FMNpRgRYlQ8b/Ta-Safe?t=xyM7ByRsGpczvFNL-0
 
 ## Links
 - LinkedIn: https://linkedin.com/in/sandrocgomes/
